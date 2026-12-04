@@ -4,6 +4,10 @@ I'm a computer engineering student at the Universidad de La Rioja, in Spain, stu
 
 Most of what's here started with "how does this actually work?" and ended with me writing it from scratch and checking it against something trustworthy.
 
+**Try it in the browser**
+- [wasm-pricer](https://ikerabad.github.io/wasm-pricer/): move the sliders and watch the price and the Greeks update. The maths is Rust compiled to WebAssembly and runs in your browser.
+- [options-pricer docs](https://ikerabad.github.io/options-pricer/options_pricer.html): the API reference for the pricing library, generated from the source.
+
 **Systems**
 - [orderbook](https://github.com/IkerAbad/orderbook): a limit order book and matching engine in C++23 with price-time priority.
 - [db-engine](https://github.com/IkerAbad/db-engine): a small SQL engine in C++23 with a B+tree, a write-ahead log and crash recovery.
