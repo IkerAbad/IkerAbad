@@ -6,6 +6,7 @@ Most of what's here started with "how does this actually work?" and ended with m
 
 **Try it in the browser**
 - [wasm-pricer](https://ikerabad.github.io/wasm-pricer/): move the sliders and watch the price and the Greeks update. The maths is Rust compiled to WebAssembly and runs in your browser.
+- [orderbook](https://ikerabad.github.io/orderbook/): send orders to my C++ matching engine, watch them wait in the queue and see who they trade with.
 - [sat-solver](https://ikerabad.github.io/sat-solver/): paste a formula and my C++ solver, compiled to WebAssembly, decides whether it can be satisfied. It checks the model or writes a proof.
 - [options-pricer docs](https://ikerabad.github.io/options-pricer/options_pricer.html): the API reference for the pricing library, generated from the source.
 
