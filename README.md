@@ -5,6 +5,14 @@ I'm a computer engineering student at the Universidad de La Rioja, in Spain, stu
 Most of what's here started with "how does this actually work?" and ended with me writing it from scratch and checking it against something trustworthy.
 
 **Try it in the browser**
+
+<p>
+  <a href="https://ikerabad.github.io/wasm-pricer/"><img src="assets/wasm-pricer.gif" width="49%" alt="An option price surface that bends as the volatility changes"></a>
+  <a href="https://ikerabad.github.io/orderbook/"><img src="assets/orderbook.gif" width="49%" alt="Orders arriving at a limit order book and trading"></a>
+  <a href="https://ikerabad.github.io/opt-solver/"><img src="assets/opt-solver.gif" width="49%" alt="The simplex method and an interior-point method reaching the same corner"></a>
+  <a href="https://ikerabad.github.io/risk-lab/"><img src="assets/risk-lab.gif" width="49%" alt="Days in 2020 and 2022 when a portfolio lost more than its VaR"></a>
+</p>
+
 - [wasm-pricer](https://ikerabad.github.io/wasm-pricer/): move the sliders and watch the price and the Greeks update. The maths is Rust compiled to WebAssembly and runs in your browser.
 - [orderbook](https://ikerabad.github.io/orderbook/): send orders to my C++ matching engine, watch them wait in the queue and see who they trade with.
 - [sat-solver](https://ikerabad.github.io/sat-solver/): paste a formula and my C++ solver, compiled to WebAssembly, decides whether it can be satisfied. It checks the model or writes a proof.
